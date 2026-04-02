@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap");
+* {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.main {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+button {
+  border: none;
+  padding: 10px;
+  height: auto;
+  width: 100%;
+  border-radius: 3px;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: "Roboto", sans-serif;
+  cursor: pointer;
+  -webkit-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.233);
+  -moz-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+  box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.021);
+}
+button:hover {
+  box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0);
+  transition: 0.2s ease-out;
+}
+
+.container {
+  width: 30%;
+  max-width: 400px;
+}
+
+.wrapper {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  margin-bottom: 2px;
+}
+.numBtn {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  width: 100%;
+  margin-right: 2px;
+}
+.methodBtn {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 50%;
+}
+.btnwrapper {
+  display: flex;
+  gap: 2px;
+}
